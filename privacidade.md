@@ -2,7 +2,7 @@
 
 *Última atualização: 1º de dezembro de 2026*
 
-O Transfera é um aplicativo de código aberto (licença MIT) para Mac que envia, baixa, sincroniza e confere arquivos entre o seu computador e serviços de armazenamento em nuvem, como Google Drive, OneDrive, Dropbox, Amazon S3 e servidores SFTP, FTP e WebDAV.
+O Transfera é um aplicativo gratuito para Mac que envia, baixa, sincroniza e confere arquivos entre o seu computador e serviços de armazenamento em nuvem, como Google Drive, OneDrive, Dropbox, Amazon S3 e servidores SFTP, FTP e WebDAV.
 
 ## Resumo
 
@@ -78,7 +78,7 @@ Dúvidas: abra uma issue no repositório do projeto ou escreva para o contato in
 
 *Last updated: December 1, 2026*
 
-Transfera is an open-source (MIT) Mac app that uploads, downloads, syncs and verifies files between your computer and cloud storage services such as Google Drive, OneDrive, Dropbox, Amazon S3, and SFTP, FTP and WebDAV servers.
+Transfera is a free Mac app that uploads, downloads, syncs and verifies files between your computer and cloud storage services such as Google Drive, OneDrive, Dropbox, Amazon S3, and SFTP, FTP and WebDAV servers.
 
 **Summary**
 - **Transfera does not collect, sell or share any of your data.** We run no servers; the app sends nothing to us.
