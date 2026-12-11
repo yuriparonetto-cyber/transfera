@@ -1,6 +1,8 @@
 # Transfera
 
-Página e política de privacidade do Transfera.
+App grátis para Mac e Windows que junta Google Drive, OneDrive, Dropbox e outras nuvens num lugar só.
 
-- Início: https://yuriparonetto-cyber.github.io/transfera/
-- Privacidade: https://yuriparonetto-cyber.github.io/transfera/privacidade.html
+**Site e download: https://usetransfera.app**
+
+- Como instalar: https://usetransfera.app/passo-a-passo
+- Privacidade: https://usetransfera.app/privacidade
