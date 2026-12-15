@@ -1,5 +1,7 @@
 # Política de privacidade do Transfera
 
+🇺🇸 *English version: [Transfera privacy policy](https://usetransfera.app/en/privacy)*
+
 *Última atualização: 1º de dezembro de 2026*
 
 O Transfera é um aplicativo gratuito para Mac que envia, baixa, sincroniza e confere arquivos entre o seu computador e serviços de armazenamento em nuvem, como Google Drive, OneDrive, Dropbox, Amazon S3 e servidores SFTP, FTP e WebDAV.
